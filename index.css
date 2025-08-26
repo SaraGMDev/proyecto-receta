@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+html{
+    background-color: rgb(226, 205, 209);
+    font-family: Lato, sans-serif;
+    line-height: 1.75;
+}
+
+html,body{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.contenedor-principal{
+    background-color: white;
+    border-radius: 10px;
+    max-width: 600px;
+    height: 100%;
+    padding: 40px 40px 40px 40px;
+    margin: 40px;
+}
+
+img{
+    border-radius: 10px;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+h1{
+    margin: 15px 0 5px 0;
+    font-family: georgia, serif;
+    font-size: 40px;
+}
+
+h2{
+    margin: 15px 0 10px 0;
+    font-family: georgia, serif;
+    color: darkred;
+    font-size: 33px;
+}
+
+h3{
+    margin: 15px 15px 10px 15px;
+    color: rgb(254, 37, 185);
+}
+
+li{
+    padding-left: 15px;
+}
+
+hr{
+    margin: 20px 0 20px 0;
+    border: 0.5px solid lightgrey;
+}
+
+.contenedor-tiempo-preparacion{
+    margin: 20px 0 20px 0;
+    background-color: rgb(249, 243, 244);
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.contenedor-tiempo-preparacion ul {
+    padding-left: 35px;
+    padding-bottom: 10px;
+}
+
+ul.circulos ::marker{
+    color: rgb(254, 37, 185);
+}
+
+.contenedor-ingredientes ul{
+    padding-left: 30px;
+    padding-bottom: 10px;
+    list-style: square;
+    columns: 2;
+    
+}
+
+.cuadrados ::marker{
+    color: darkred;
+}
+
+.contenedor-preparacion ul{
+    padding-left: 30px;
+    padding-bottom: 10px;
+    list-style: numbers;
+}
+
+.numeros ::marker{
+    font-weight: bold;
+    color: darkred;
+}
+
+table{
+    width: 100%;
+}
+
+td{
+    width: 50%;
+    border-bottom: 2px solid lightgrey;
+    padding: 15px 0 15px 30px;
+}
+
+.ultima-celda{
+    border-bottom: 0;
+}
+
+.datos{
+    font-weight: bold;
+    color: darkred;
+}
+
